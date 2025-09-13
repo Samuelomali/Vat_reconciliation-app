@@ -1,0 +1,14 @@
+#ignore environment files and app builder 
+.env
+simple_build.py
+config/secrets.json
+
+
+# Ignore build/dist folders at the root
+/build/
+/dist/
+/FinancialVATTool_Distribution/
+/.vscode/
+
+
+
